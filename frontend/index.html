@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Offline YouTube Summarizer</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Offline YouTube Video Summarizer</h1>
+    <p>Paste a public YouTube URL and get a concise summary, fully offline.</p>
+
+    <div class="form">
+      <input id="url-input" type="text" placeholder="https://www.youtube.com/watch?v=..." />
+      <label>
+        <input id="diarization-checkbox" type="checkbox" />
+        Enable Speaker Diarization (slower)
+      </label>
+      <button id="summarize-btn">Summarize</button>
+    </div>
+
+    <div id="status"></div>
+
+    <div class="output">
+      <h2>Summary</h2>
+      <pre id="summary"></pre>
+
+      <h2>Transcript</h2>
+      <pre id="transcript"></pre>
+
+      <h2>Speaker Segments</h2>
+      <pre id="diarization"></pre>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
